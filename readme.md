@@ -8,7 +8,7 @@
 
 ## 📸 Foto personal
 
-![Mi foto](foto.jpeg)
+<img src="foto.jpeg" alt="Mi foto" width="170"/>
 
 ---
 
